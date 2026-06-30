@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Paper & docs
+Paper/
+Paper.zip
+paper_overleaf_marked_diff.zip
+paper_overleaf_sync.zip
+
+# Model artifacts
+artifacts/
+
+# Experiment outputs & results
+experiments/
+results/
+
+# Data
+data/
+
+# Misc
+*.synctex.gz
